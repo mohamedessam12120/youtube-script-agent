@@ -48,7 +48,7 @@ The nodes share one typed state. The first two use Pydantic models for structure
 ## Example
 
 ```python
-result = graph.invoke(
+result = app.invoke(
     {"user_request": "I want to create a YouTube video about the benefits of meditation."}
 )
 print(result["final_video_script"])
